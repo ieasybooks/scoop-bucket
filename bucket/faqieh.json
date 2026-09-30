@@ -1,16 +1,16 @@
 {
-    "version": "0.0.4",
+    "version": "0.0.5",
     "description": "CLI for Faqieh's public API",
     "homepage": "https://faqieh.com",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.4/faqieh-windows-amd64.exe#/faqieh.exe",
-            "hash": "77e58fbdfa6838cc4579a7fd9abbdbb9c2f7bf9ea6fadc47f15aa1e3ae51eae0"
+            "url": "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-windows-amd64.exe#/faqieh.exe",
+            "hash": "a4a74ec18f696377d448065476493a3d6c2d1a3f09d2c04a45aacda946203d77"
         },
         "arm64": {
-            "url": "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.4/faqieh-windows-arm64.exe#/faqieh.exe",
-            "hash": "8e2eb97600b2033b5f23039fa4be64820befcf33651fa56d84b9a1ff8c5c8656"
+            "url": "https://github.com/ieasybooks/faqieh-cli/releases/download/v0.0.5/faqieh-windows-arm64.exe#/faqieh.exe",
+            "hash": "8d5f1cdf1a7e3e9bc9946b12328e3313d01c63524f108e4d952a549953a3bd82"
         }
     },
     "bin": "faqieh.exe"
