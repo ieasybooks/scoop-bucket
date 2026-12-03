@@ -1,7 +1,5 @@
 # ieasybooks Scoop bucket
 
-Private staging repository. These commands will work once this bucket and the CLI releases are public.
-
 Install Faqieh on Windows (x64 or ARM64):
 
 ```powershell
